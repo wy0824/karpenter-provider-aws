@@ -1,0 +1,41 @@
+pkg/apis/v1/zz_generated.deepcopy.go
+  s_35ecf6dbdcca73::t_19bab1f4b99013 200-204
+pkg/controllers/nodeclass/metrics.go
+  s_35ecf6dbdcca73::t_7de19f79088617 1-73
+website/content/en/preview/reference/metrics.md
+  s_35ecf6dbdcca73::t_19bab1f4b99013 1103-1122
+website/content/en/preview/concepts/nodeclasses.md
+  s_35ecf6dbdcca73::t_cfba4fab8a9d42 2016,2031,2040
+charts/karpenter-crd/templates/karpenter.k8s.aws_ec2nodeclasses.yaml
+  s_35ecf6dbdcca73::t_19bab1f4b99013 780-783
+pkg/controllers/nodeclass/controller.go
+  s_35ecf6dbdcca73::t_e0f06cd97ffd9a 27
+  s_35ecf6dbdcca73::t_eb51d0e86f4097 76,104,112,115,241
+pkg/apis/crds/karpenter.k8s.aws_ec2nodeclasses.yaml
+  s_35ecf6dbdcca73::t_19bab1f4b99013 777-780
+pkg/controllers/nodeclass/capacityreservation_test.go
+  s_35ecf6dbdcca73::t_4110ce2d6795c3 439
+  s_35ecf6dbdcca73::t_1aea1345614fb4 26,60,182,403-438
+pkg/apis/v1/ec2nodeclass_status.go
+  s_35ecf6dbdcca73::t_dd3acda5b8044d 120-122
+  s_35ecf6dbdcca73::t_a173e7899256d3 278
+pkg/controllers/nodeclass/capacityreservation.go
+  s_35ecf6dbdcca73::t_897ac283bcb1cf 118-119
+  s_35ecf6dbdcca73::t_157615e2393ddd 31,41-44,47,49-52,63,78,86,88,99-117
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.16",
+  "base_commit_sha": "3ea1099bfd0b3fc0c710e2e40eb9cabfa5df624b",
+  "prompts": {},
+  "sessions": {
+    "s_35ecf6dbdcca73": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "b65d3cf8-d4f0-48dc-9828-3d4eae7b7d64",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Nathan Yuan <nathan.yuan@zoom.us>"
+    }
+  }
+}
