@@ -117,6 +117,9 @@ type CapacityReservation struct {
 	// +kubebuilder:default=active
 	// +optional
 	State CapacityReservationState `json:"state"`
+	// The total number of instances for which the capacity reservation reserves capacity.
+	// +optional
+	TotalInstanceCount *int32 `json:"totalInstanceCount,omitempty"`
 }
 
 type CapacityReservationType string
@@ -272,5 +275,6 @@ func CapacityReservationFromEC2(clk clock.Clock, cr *ec2types.CapacityReservatio
 		ReservationType:       reservationType,
 		Interruptible:         lo.FromPtrOr(cr.Interruptible, false),
 		State:                 state,
+		TotalInstanceCount:    cr.TotalInstanceCount,
 	}, nil
 }

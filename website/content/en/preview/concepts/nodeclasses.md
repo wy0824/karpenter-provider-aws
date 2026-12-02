@@ -2013,6 +2013,7 @@ status:
 | `reservationType`       | `default`              | The type of the capacity reservation. Can be `default` or `capacity-block`.          |
 | `state`                 | `active`               | The state of the capacity reservation. Can be `active` or `expiring`.                |
 | `interruptible`         | `true` or `false`      | Whether the capacity reservation is interruptible.                                   |
+| `totalInstanceCount`    | `4`                    | The total number of instances the capacity reservation reserves capacity for.        |
 
 #### Examples
 
@@ -2027,6 +2028,7 @@ status:
     ownerID: "012345678901"
     reservationType: capacity-block
     state: expiring
+    totalInstanceCount: 2
   - availabilityZone: us-west-2c
     id: cr-12345678901234567
     instanceMatchCriteria: open
@@ -2035,6 +2037,7 @@ status:
     ownerID: "98765432109"
     reservationType: default
     state: active
+    totalInstanceCount: 4
 ```
 
 ## status.instanceProfile

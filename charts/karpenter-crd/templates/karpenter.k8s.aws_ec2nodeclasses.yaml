@@ -777,6 +777,10 @@ spec:
                           - active
                           - expiring
                         type: string
+                      totalInstanceCount:
+                        description: The total number of instances for which the capacity reservation reserves capacity.
+                        format: int32
+                        type: integer
                     required:
                       - availabilityZone
                       - id
