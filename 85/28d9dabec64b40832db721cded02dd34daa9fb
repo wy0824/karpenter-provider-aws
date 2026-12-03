@@ -1,0 +1,29 @@
+pkg/controllers/nodeclass/controller.go
+  s_ac2543120465bb::t_6a5eca4b8f7adc 237
+pkg/controllers/nodeclass/capacityreservation.go
+  s_ac2543120465bb::t_6a5eca4b8f7adc 58-59,83-90,102-104
+  s_ac2543120465bb::t_f2c3f8d63433b3 105-106
+pkg/controllers/nodeclass/capacityreservation_test.go
+  s_ac2543120465bb::t_6a5eca4b8f7adc 26,60,402-437
+  s_ac2543120465bb::t_b4d2a8c19d45e0 438
+pkg/controllers/nodeclass/metrics.go
+  s_ac2543120465bb::t_6a5eca4b8f7adc 1-73
+website/content/en/preview/reference/metrics.md
+  s_ac2543120465bb::t_6a5eca4b8f7adc 1103-1122
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.16",
+  "base_commit_sha": "8528d9dabec64b40832db721cded02dd34daa9fb",
+  "prompts": {},
+  "sessions": {
+    "s_ac2543120465bb": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "89dc2cf2-d806-493d-999c-ef30d1f831a3",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "wy0824 <31656303+wy0824@users.noreply.github.com>"
+    }
+  }
+}
